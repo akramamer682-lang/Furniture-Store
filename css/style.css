@@ -270,7 +270,7 @@ button{
 /* end main area  */
 
 /* start section-one area  */
- .type-product{
+.type-product{
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
@@ -285,7 +285,7 @@ button{
 .type-product > div::after{
     content: "";
     width: 100%;
-    height: 30%;
+    height: 40%;
     background-image: linear-gradient(to top,#000000,#00000005);
     position: absolute;
     bottom: 0;
@@ -318,7 +318,7 @@ button{
 
 .type-product  div .product h2{
     color: #fff;
-    margin: 15px 0 20px;
+    margin: 25px 0 20px;
 }
 .type-product  div .product a{
     color: #CEBD9C;
