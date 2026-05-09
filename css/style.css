@@ -2,10 +2,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    /* transition: all 0.1s linear; */
 }
 body{
-    /* height: fit-content; */
     font-family: 'Merriweather', serif ;
 
 }
@@ -216,14 +214,12 @@ button{
 .main-background{
     width: 100%;
     height: 90vh;
-    
     position: relative;
-    /* margin-left: auto; */
 }
 .back{
     width: 60%;
     height: 100%;
-    background-image: url(../images/4.jpeg);
+    background-image: url(../images/backgraund.jpeg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
